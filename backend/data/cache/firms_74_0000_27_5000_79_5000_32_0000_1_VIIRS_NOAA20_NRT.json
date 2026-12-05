@@ -1,0 +1,74 @@
+{
+  "records": [
+    {
+      "source": "NASA_FIRMS_VIIRS_NOAA20_NRT",
+      "latitude": 27.56386,
+      "longitude": 75.84707,
+      "observation_time": "2026-12-05T08:34:00Z",
+      "frp": 2.71,
+      "confidence": "nominal",
+      "confidence_raw": "n",
+      "satellite": "N20",
+      "instrument": "VIIRS",
+      "daynight": "D",
+      "raw": {
+        "latitude": 27.56386,
+        "longitude": 75.84707,
+        "bright_ti4": 325.42,
+        "scan": 0.41,
+        "track": 0.45,
+        "acq_date": "2026-12-05",
+        "acq_time": 834,
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "confidence": "n",
+        "version": "2.0NRT",
+        "bright_ti5": 286.58,
+        "frp": 2.71,
+        "daynight": "D"
+      }
+    },
+    {
+      "source": "NASA_FIRMS_VIIRS_NOAA20_NRT",
+      "latitude": 29.04402,
+      "longitude": 75.8113,
+      "observation_time": "2026-12-05T08:34:00Z",
+      "frp": 3.68,
+      "confidence": "nominal",
+      "confidence_raw": "n",
+      "satellite": "N20",
+      "instrument": "VIIRS",
+      "daynight": "D",
+      "raw": {
+        "latitude": 29.04402,
+        "longitude": 75.8113,
+        "bright_ti4": 336.71,
+        "scan": 0.42,
+        "track": 0.45,
+        "acq_date": "2026-12-05",
+        "acq_time": 834,
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "confidence": "n",
+        "version": "2.0NRT",
+        "bright_ti5": 293.45,
+        "frp": 3.68,
+        "daynight": "D"
+      }
+    }
+  ],
+  "meta": {
+    "source": "NASA_FIRMS",
+    "fetched_at": "2026-12-05T17:57:36.913507Z",
+    "status": "delayed",
+    "newest_observation_time": "2026-12-05T08:34:00Z",
+    "age_minutes": 563.62,
+    "record_count": 2,
+    "dropped_count": 0,
+    "warnings": [
+      "Data is delayed by 563.6 minutes (threshold: 180 mins)."
+    ],
+    "error": null,
+    "message": "Fetched 2 record(s) from NASA_FIRMS (delayed by 563.6 mins)."
+  }
+}

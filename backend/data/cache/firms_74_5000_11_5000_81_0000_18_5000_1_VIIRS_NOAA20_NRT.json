@@ -1,0 +1,15 @@
+{
+  "records": [],
+  "meta": {
+    "source": "NASA_FIRMS",
+    "fetched_at": "2026-12-05T18:52:46.922673Z",
+    "status": "live",
+    "newest_observation_time": null,
+    "age_minutes": null,
+    "record_count": 0,
+    "dropped_count": 0,
+    "warnings": [],
+    "error": null,
+    "message": "Fetched 0 live record(s) from NASA_FIRMS successfully."
+  }
+}

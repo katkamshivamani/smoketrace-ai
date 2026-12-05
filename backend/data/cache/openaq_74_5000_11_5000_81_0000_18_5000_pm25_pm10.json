@@ -1,0 +1,134 @@
+{
+  "records": [
+    {
+      "source": "OpenAQ",
+      "station_id": "407",
+      "station_name": "Zoo Park, Hyderabad - TSPCB",
+      "latitude": 17.349694,
+      "longitude": 78.451437,
+      "parameter": "pm25",
+      "value": 55.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T17:30:00Z",
+      "fetched_at": "2026-12-05T18:52:46.929100Z",
+      "provider_ids": {
+        "location_id": 407,
+        "sensor_id": 12235583
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T17:30:00Z",
+          "local": "2026-12-05T23:00:00+05:30"
+        },
+        "value": 55.0,
+        "coordinates": {
+          "latitude": 17.349694,
+          "longitude": 78.451437
+        },
+        "sensorsId": 12235583,
+        "locationsId": 407
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "407",
+      "station_name": "Zoo Park, Hyderabad - TSPCB",
+      "latitude": 17.349694,
+      "longitude": 78.451437,
+      "parameter": "pm10",
+      "value": 97.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T17:30:00Z",
+      "fetched_at": "2026-12-05T18:52:46.929100Z",
+      "provider_ids": {
+        "location_id": 407,
+        "sensor_id": 12235582
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T17:30:00Z",
+          "local": "2026-12-05T23:00:00+05:30"
+        },
+        "value": 97.0,
+        "coordinates": {
+          "latitude": 17.349694,
+          "longitude": 78.451437
+        },
+        "sensorsId": 12235582,
+        "locationsId": 407
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "2586",
+      "station_name": "Manali, Chennai - CPCB",
+      "latitude": 13.164544,
+      "longitude": 80.26285,
+      "parameter": "pm25",
+      "value": 38.57,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T17:00:00Z",
+      "fetched_at": "2026-12-05T18:52:46.929100Z",
+      "provider_ids": {
+        "location_id": 2586,
+        "sensor_id": 12235653
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T17:00:00Z",
+          "local": "2026-12-05T22:30:00+05:30"
+        },
+        "value": 38.57,
+        "coordinates": {
+          "latitude": 13.164544,
+          "longitude": 80.26285
+        },
+        "sensorsId": 12235653,
+        "locationsId": 2586
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "2586",
+      "station_name": "Manali, Chennai - CPCB",
+      "latitude": 13.164544,
+      "longitude": 80.26285,
+      "parameter": "pm10",
+      "value": 101.64,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T17:00:00Z",
+      "fetched_at": "2026-12-05T18:52:46.929100Z",
+      "provider_ids": {
+        "location_id": 2586,
+        "sensor_id": 12235652
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T17:00:00Z",
+          "local": "2026-12-05T22:30:00+05:30"
+        },
+        "value": 101.64,
+        "coordinates": {
+          "latitude": 13.164544,
+          "longitude": 80.26285
+        },
+        "sensorsId": 12235652,
+        "locationsId": 2586
+      }
+    }
+  ],
+  "meta": {
+    "source": "OpenAQ",
+    "fetched_at": "2026-12-05T18:52:46.929100Z",
+    "status": "live",
+    "newest_observation_time": "2026-12-05T17:30:00Z",
+    "age_minutes": 82.78,
+    "record_count": 4,
+    "dropped_count": 0,
+    "warnings": [
+      "Skipped 13 station reading(s) older than 6.0 hours."
+    ],
+    "error": null,
+    "message": "Fetched 4 live record(s) from OpenAQ successfully."
+  }
+}

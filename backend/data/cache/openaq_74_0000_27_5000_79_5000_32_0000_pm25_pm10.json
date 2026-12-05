@@ -1,0 +1,250 @@
+{
+  "records": [
+    {
+      "source": "OpenAQ",
+      "station_id": "17",
+      "station_name": "R K Puram, Delhi - DPCC",
+      "latitude": 28.563262,
+      "longitude": 77.186937,
+      "parameter": "pm25",
+      "value": 217.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 17,
+        "sensor_id": 12234787
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 217.0,
+        "coordinates": {
+          "latitude": 28.563262,
+          "longitude": 77.186937
+        },
+        "sensorsId": 12234787,
+        "locationsId": 17
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "17",
+      "station_name": "R K Puram, Delhi - DPCC",
+      "latitude": 28.563262,
+      "longitude": 77.186937,
+      "parameter": "pm10",
+      "value": 276.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 17,
+        "sensor_id": 12234786
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 276.0,
+        "coordinates": {
+          "latitude": 28.563262,
+          "longitude": 77.186937
+        },
+        "sensorsId": 12234786,
+        "locationsId": 17
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "50",
+      "station_name": "Punjabi Bagh, Delhi - DPCC",
+      "latitude": 28.674045,
+      "longitude": 77.131023,
+      "parameter": "pm25",
+      "value": 240.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 50,
+        "sensor_id": 12234796
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 240.0,
+        "coordinates": {
+          "latitude": 28.674045,
+          "longitude": 77.131023
+        },
+        "sensorsId": 12234796,
+        "locationsId": 50
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "50",
+      "station_name": "Punjabi Bagh, Delhi - DPCC",
+      "latitude": 28.674045,
+      "longitude": 77.131023,
+      "parameter": "pm10",
+      "value": 350.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 50,
+        "sensor_id": 12234795
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 350.0,
+        "coordinates": {
+          "latitude": 28.674045,
+          "longitude": 77.131023
+        },
+        "sensorsId": 12234795,
+        "locationsId": 50
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "235",
+      "station_name": "Anand Vihar, New Delhi - DPCC",
+      "latitude": 28.646835,
+      "longitude": 77.316032,
+      "parameter": "pm10",
+      "value": 368.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:15:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 235,
+        "sensor_id": 12235609
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:15:00Z",
+          "local": "2026-12-05T21:45:00+05:30"
+        },
+        "value": 368.0,
+        "coordinates": {
+          "latitude": 28.646835,
+          "longitude": 77.316032
+        },
+        "sensorsId": 12235609,
+        "locationsId": 235
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "235",
+      "station_name": "Anand Vihar, New Delhi - DPCC",
+      "latitude": 28.646835,
+      "longitude": 77.316032,
+      "parameter": "pm25",
+      "value": 179.0,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:15:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 235,
+        "sensor_id": 12235610
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:15:00Z",
+          "local": "2026-12-05T21:45:00+05:30"
+        },
+        "value": 179.0,
+        "coordinates": {
+          "latitude": 28.646835,
+          "longitude": 77.316032
+        },
+        "sensorsId": 12235610,
+        "locationsId": 235
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "301",
+      "station_name": "Vikas Sadan, Gurugram - HSPCB",
+      "latitude": 28.4501238,
+      "longitude": 77.0263051,
+      "parameter": "pm25",
+      "value": 123.2,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 301,
+        "sensor_id": 14258988
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 123.2,
+        "coordinates": {
+          "latitude": 28.4501238,
+          "longitude": 77.0263051
+        },
+        "sensorsId": 14258988,
+        "locationsId": 301
+      }
+    },
+    {
+      "source": "OpenAQ",
+      "station_id": "301",
+      "station_name": "Vikas Sadan, Gurugram - HSPCB",
+      "latitude": 28.4501238,
+      "longitude": 77.0263051,
+      "parameter": "pm10",
+      "value": 361.8,
+      "unit": "ug/m3",
+      "observation_time": "2026-12-05T16:30:00Z",
+      "fetched_at": "2026-12-05T17:57:36.918286Z",
+      "provider_ids": {
+        "location_id": 301,
+        "sensor_id": 14258987
+      },
+      "raw": {
+        "datetime": {
+          "utc": "2026-12-05T16:30:00Z",
+          "local": "2026-12-05T22:00:00+05:30"
+        },
+        "value": 361.8,
+        "coordinates": {
+          "latitude": 28.4501238,
+          "longitude": 77.0263051
+        },
+        "sensorsId": 14258987,
+        "locationsId": 301
+      }
+    }
+  ],
+  "meta": {
+    "source": "OpenAQ",
+    "fetched_at": "2026-12-05T17:57:36.918286Z",
+    "status": "live",
+    "newest_observation_time": "2026-12-05T16:30:00Z",
+    "age_minutes": 87.62,
+    "record_count": 8,
+    "dropped_count": 0,
+    "warnings": [
+      "Skipped 17 station reading(s) older than 6.0 hours."
+    ],
+    "error": null,
+    "message": "Fetched 8 live record(s) from OpenAQ successfully."
+  }
+}
